@@ -1,3 +1,9 @@
+qwlroots (0.3.0-deepin+2) unstable; urgency=medium
+
+  * Bump version to 0.3.0-deepin+2
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:38:12 +0800
+
 qwlroots (0.3.0-deepin+1) unstable; urgency=medium
 
  * Sync upstream code
